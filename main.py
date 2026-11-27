@@ -20,20 +20,20 @@ numerical_columns = df.select_dtypes(include=['int64', 'float64']).columns
 print("Categorical Columns:", categorical_columns)
 print("Numerical Columns", numerical_columns)
 
-# # visualization of categorical columns
-# for col in categorical_columns:
-#     plt.figure(figsize=(8,4))
-#     plt.title(f'Distribution of {col}')
-#     sns.barplot(x=df[col].value_counts().index, y=df[col].value_counts().values)
-#     plt.show()
+# visualization of categorical columns
+for col in categorical_columns:
+    plt.figure(figsize=(8,4))
+    plt.title(f'Distribution of {col}')
+    sns.barplot(x=df[col].value_counts().index, y=df[col].value_counts().values)
+    plt.show()
     
     
 # # visualization of numerical columns
-# for col in numerical_columns:
-#     plt.figure(figsize=(8,4))
-#     plt.title(f'Distribution of {col}')
-#     sns.histplot(df[col], kde=True)
-#     plt.show()
+for col in numerical_columns:
+    plt.figure(figsize=(8,4))
+    plt.title(f'Distribution of {col}')
+    sns.histplot(df[col], kde=True)
+    plt.show()
     
     
     
